@@ -2,8 +2,6 @@
 
 ### Morning
 
-
-***
 Lucas scrolls through his streaming service, trying to remember which episode of his favorite series he watched last. “Was I on episode 5 or 6?” he wonders, annoyed at having to skim through scenes to jog his memory.
 
 ### Late Morning
