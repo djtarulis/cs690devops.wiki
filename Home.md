@@ -22,4 +22,17 @@ As Lucas winds down for the day, he thinks about how much he loves discovering n
 
 # Business Requirements
 
+The system must provide a centralized platform that allows users to track viewing progress, save and prioritize content recommendations, and identify where to watch them — eliminating the disorganization that leads to lost progress, forgotten titles, and wasted time browsing.
+
 # Use Cases
+
+* Track Viewing Progress
+  * Lucas needs to log which episode/season he's currently on for any series he's watching, so he never loses his place.
+* Save Content for Later ("Watchlist")
+  * When Lucas hears about a movie or show from a coworker, social media, or any other source, he needs a quick way to capture it before he forgets.
+* Browse a Personal Watchlist
+  * Instead of scrolling endlessly through streaming platforms, Lucas should be able to consult his own curated list of content he actually wants to watch.
+* Prioritize Content
+  * When overwhelmed by options, Lucas needs a way to rank or organize what he wants to watch next, so decision fatigue doesn't paralyze him.
+* Know Where to Watch
+  * Lucas needs to know which streaming platform carries each title, so he isn't hunting across services.
