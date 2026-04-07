@@ -57,10 +57,10 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-2.1] | Users can add a title to their watchlist manually by typing a name |
-| [FR-2.2] | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
-| [FR-2.3] | Users can remove or archive titles from their watchlist |
-| [FR-2.4] | Users can prioritize or reorder items in their watchlist |
+| [FR-2.1](https://github.com/djtarulis/cs690devops/issues/5) | Users can add a title to their watchlist manually by typing a name |
+| [FR-2.2](https://github.com/djtarulis/cs690devops/issues/2) | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
+| [FR-2.3](https://github.com/djtarulis/cs690devops/issues/2) | Users can remove or archive titles from their watchlist |
+| [FR-2.4](https://github.com/djtarulis/cs690devops/issues/2) | Users can prioritize or reorder items in their watchlist |
 
 ---
 
@@ -70,8 +70,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-3.1] | Users can filter and sort their watchlist by genre, priority, or date added |
-| [FR-3.2] | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
+| [FR-3.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can filter and sort their watchlist by genre, priority, or date added |
+| [FR-3.2](https://github.com/djtarulis/cs690devops/issues/2) | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
 
 ---
 
@@ -81,9 +81,9 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-4.1] | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
-| [FR-4.2] | Users can sort their watchlist by priority to surface the most important titles first |
-| [FR-4.3] | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
+| [FR-4.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
+| [FR-4.2](https://github.com/djtarulis/cs690devops/issues/2) | Users can sort their watchlist by priority to surface the most important titles first |
+| [FR-4.3](https://github.com/djtarulis/cs690devops/issues/2) | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
 
 ---
 
@@ -93,9 +93,9 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-5.1] | Each title displays which streaming platform(s) it is currently available on |
-| [FR-5.2] | Platform availability information is refreshed regularly to reflect current catalog changes |
-| [FR-5.3] | Users are notified if a saved title becomes available on a platform they have access to |
+| [FR-5.1](https://github.com/djtarulis/cs690devops/issues/2) | Each title displays which streaming platform(s) it is currently available on |
+| [FR-5.2](https://github.com/djtarulis/cs690devops/issues/2) | Platform availability information is refreshed regularly to reflect current catalog changes |
+| [FR-5.3](https://github.com/djtarulis/cs690devops/issues/2) | Users are notified if a saved title becomes available on a platform they have access to |
 
 ---
 
@@ -105,8 +105,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-6.1] | Users can add a title with only a name and nothing else required |
-| [FR-6.2] | The system provides search autocomplete to resolve partial or misspelled title entries |
+| [FR-6.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can add a title with only a name and nothing else required |
+| [FR-6.2](https://github.com/djtarulis/cs690devops/issues/2) | The system provides search autocomplete to resolve partial or misspelled title entries |
 
 ---
 
