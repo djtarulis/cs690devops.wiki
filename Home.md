@@ -14,7 +14,6 @@
 </ul>
 <hr>
 <h2>Overview</h2>
-<hr>
 <h2>User Scenario</h2>
 <blockquote>
 <p><em>A Day in the Life of Lucas</em></p>
