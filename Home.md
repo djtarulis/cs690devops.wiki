@@ -46,8 +46,8 @@ The system must provide a centralized platform that allows users to track viewin
 | ID | Functional Requirement |
 |----|------------------------|
 | [FR-1.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can mark a title as **Watched**, **Watching**, or **Want to Watch** |
-| FR-1.2 | For series, users can log the specific season and episode they are currently on |
-| FR-1.3 | Users can view a complete history of all content they have finished |
+| [FR-1.2](https://github.com/djtarulis/cs690devops/issues/3) | For series, users can log the specific season and episode they are currently on |
+| [FR-1.3](https://github.com/djtarulis/cs690devops/issues/4) | Users can view a complete history of all content they have finished |
 
 ---
 
@@ -57,10 +57,10 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| FR-2.1 | Users can add a title to their watchlist manually by typing a name |
-| FR-2.2 | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
-| FR-2.3 | Users can remove or archive titles from their watchlist |
-| FR-2.4 | Users can prioritize or reorder items in their watchlist |
+| [FR-2.1] | Users can add a title to their watchlist manually by typing a name |
+| [FR-2.2] | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
+| [FR-2.3] | Users can remove or archive titles from their watchlist |
+| [FR-2.4] | Users can prioritize or reorder items in their watchlist |
 
 ---
 
@@ -70,8 +70,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| FR-3.1 | Users can filter and sort their watchlist by genre, priority, or date added |
-| FR-3.2 | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
+| [FR-3.1] | Users can filter and sort their watchlist by genre, priority, or date added |
+| [FR-3.2] | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
 
 ---
 
@@ -81,9 +81,9 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| FR-4.1 | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
-| FR-4.2 | Users can sort their watchlist by priority to surface the most important titles first |
-| FR-4.3 | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
+| [FR-4.1] | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
+| [FR-4.2] | Users can sort their watchlist by priority to surface the most important titles first |
+| [FR-4.3] | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
 
 ---
 
@@ -93,9 +93,9 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| FR-5.1 | Each title displays which streaming platform(s) it is currently available on |
-| FR-5.2 | Platform availability information is refreshed regularly to reflect current catalog changes |
-| FR-5.3 | Users are notified if a saved title becomes available on a platform they have access to |
+| [FR-5.1] | Each title displays which streaming platform(s) it is currently available on |
+| [FR-5.2] | Platform availability information is refreshed regularly to reflect current catalog changes |
+| [FR-5.3] | Users are notified if a saved title becomes available on a platform they have access to |
 
 ---
 
@@ -105,8 +105,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| FR-6.1 | Users can add a title with only a name and nothing else required |
-| FR-6.2 | The system provides search autocomplete to resolve partial or misspelled title entries |
+| [FR-6.1] | Users can add a title with only a name and nothing else required |
+| [FR-6.2] | The system provides search autocomplete to resolve partial or misspelled title entries |
 
 ---
 
@@ -116,8 +116,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| NFR-1.1 | A user must be able to add a title to their watchlist in under 10 seconds with no prior training |
-| NFR-1.2 | The system must be fully accessible on both mobile and desktop devices |
+| [NFR-1.1] | A user must be able to add a title to their watchlist in under 10 seconds with no prior training |
+| [NFR-1.2] | The system must be fully accessible on both mobile and desktop devices |
 
 ---
 
@@ -125,8 +125,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| NFR-2.1 | Search and autocomplete results must return within 2 seconds |
-| NFR-2.2 | Watchlist and progress data must load within 3 seconds on a standard mobile connection |
+| [NFR-2.1] | Search and autocomplete results must return within 2 seconds |
+| [NFR-2.2] | Watchlist and progress data must load within 3 seconds on a standard mobile connection |
 
 ---
 
@@ -134,8 +134,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| NFR-3.1 | The system must persist all user data reliably — no viewing progress or watchlist entries should ever be silently lost |
-| NFR-3.2 | Platform availability data must be refreshed on a regular schedule to prevent stale results |
+| [NFR-3.1] | The system must persist all user data reliably — no viewing progress or watchlist entries should ever be silently lost |
+| [NFR-3.2] | Platform availability data must be refreshed on a regular schedule to prevent stale results |
 
 ---
 
@@ -143,8 +143,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| NFR-4.1 | The system must support watchlists of unlimited size without degrading performance |
-| NFR-4.2 | The system must accommodate a growing number of supported streaming platforms without architectural rework |
+| [NFR-4.1] | The system must support watchlists of unlimited size without degrading performance |
+| [NFR-4.2] | The system must accommodate a growing number of supported streaming platforms without architectural rework |
 
 ---
 
@@ -152,8 +152,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| NFR-5.1 | User watchlist and viewing history data must be stored securely |
-| NFR-5.2 | User data must never be shared with third parties without explicit user consent |
+| [NFR-5.1] | User watchlist and viewing history data must be stored securely |
+| [NFR-5.2] | User data must never be shared with third parties without explicit user consent |
 
 ---
 
@@ -161,7 +161,7 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| NFR-6.1 | Streaming platform integrations must be modular so that new services can be added without significant rework |
-| NFR-6.2 | The codebase must include documentation sufficient for a new developer to onboard within one day |
+| [NFR-6.1] | Streaming platform integrations must be modular so that new services can be added without significant rework |
+| [NFR-6.2] | The codebase must include documentation sufficient for a new developer to onboard within one day |
 
 ---
