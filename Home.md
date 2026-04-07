@@ -81,9 +81,9 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-4.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
-| [FR-4.2](https://github.com/djtarulis/cs690devops/issues/2) | Users can sort their watchlist by priority to surface the most important titles first |
-| [FR-4.3](https://github.com/djtarulis/cs690devops/issues/2) | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
+| [FR-4.1](https://github.com/djtarulis/cs690devops/issues/11) | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
+| [FR-4.2](https://github.com/djtarulis/cs690devops/issues/12) | Users can sort their watchlist by priority to surface the most important titles first |
+| [FR-4.3](https://github.com/djtarulis/cs690devops/issues/13) | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
 
 ---
 
@@ -93,9 +93,9 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-5.1](https://github.com/djtarulis/cs690devops/issues/2) | Each title displays which streaming platform(s) it is currently available on |
-| [FR-5.2](https://github.com/djtarulis/cs690devops/issues/2) | Platform availability information is refreshed regularly to reflect current catalog changes |
-| [FR-5.3](https://github.com/djtarulis/cs690devops/issues/2) | Users are notified if a saved title becomes available on a platform they have access to |
+| [FR-5.1](https://github.com/djtarulis/cs690devops/issues/14) | Each title displays which streaming platform(s) it is currently available on |
+| [FR-5.2](https://github.com/djtarulis/cs690devops/issues/15) | Platform availability information is refreshed regularly to reflect current catalog changes |
+| [FR-5.3](https://github.com/djtarulis/cs690devops/issues/16) | Users are notified if a saved title becomes available on a platform they have access to |
 
 ---
 
@@ -105,8 +105,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-6.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can add a title with only a name and nothing else required |
-| [FR-6.2](https://github.com/djtarulis/cs690devops/issues/2) | The system provides search autocomplete to resolve partial or misspelled title entries |
+| [FR-6.1](https://github.com/djtarulis/cs690devops/issues/17) | Users can add a title with only a name and nothing else required |
+| [FR-6.2](https://github.com/djtarulis/cs690devops/issues/18) | The system provides search autocomplete to resolve partial or misspelled title entries |
 
 ---
 
