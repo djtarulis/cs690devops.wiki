@@ -116,7 +116,7 @@ The system must provide a centralized platform that allows users to track viewin
 | ID | Requirement |
 |----|-------------|
 | [NFR-1.1](https://github.com/djtarulis/cs690devops/issues/19) | A user must be able to add a title to their watchlist in under 10 seconds with no prior training |
-| [NFR-1.2](https://github.com/djtarulis/cs690devops/issues/5) | The system must be fully accessible on both mobile and desktop devices |
+| [NFR-1.2](https://github.com/djtarulis/cs690devops/issues/20) | The system must be fully accessible on both mobile and desktop devices |
 
 ---
 
@@ -124,8 +124,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| [NFR-2.1](https://github.com/djtarulis/cs690devops/issues/5) | Search and autocomplete results must return within 2 seconds |
-| [NFR-2.2](https://github.com/djtarulis/cs690devops/issues/5) | Watchlist and progress data must load within 3 seconds on a standard mobile connection |
+| [NFR-2.1](https://github.com/djtarulis/cs690devops/issues/21) | Search and autocomplete results must return within 2 seconds |
+| [NFR-2.2](https://github.com/djtarulis/cs690devops/issues/22) | Watchlist and progress data must load within 3 seconds on a standard mobile connection |
 
 ---
 
@@ -133,8 +133,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| [NFR-3.1](https://github.com/djtarulis/cs690devops/issues/5) | The system must persist all user data reliably — no viewing progress or watchlist entries should ever be silently lost |
-| [NFR-3.2](https://github.com/djtarulis/cs690devops/issues/5) | Platform availability data must be refreshed on a regular schedule to prevent stale results |
+| [NFR-3.1](https://github.com/djtarulis/cs690devops/issues/23) | The system must persist all user data reliably — no viewing progress or watchlist entries should ever be silently lost |
+| [NFR-3.2](https://github.com/djtarulis/cs690devops/issues/24) | Platform availability data must be refreshed on a regular schedule to prevent stale results |
 
 ---
 
@@ -142,8 +142,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| [NFR-4.1](https://github.com/djtarulis/cs690devops/issues/5) | The system must support watchlists of unlimited size without degrading performance |
-| [NFR-4.2](https://github.com/djtarulis/cs690devops/issues/5) | The system must accommodate a growing number of supported streaming platforms without architectural rework |
+| [NFR-4.1](https://github.com/djtarulis/cs690devops/issues/25) | The system must support watchlists of unlimited size without degrading performance |
+| [NFR-4.2](https://github.com/djtarulis/cs690devops/issues/26) | The system must accommodate a growing number of supported streaming platforms without architectural rework |
 
 ---
 
@@ -151,8 +151,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| [NFR-5.1](https://github.com/djtarulis/cs690devops/issues/5) | User watchlist and viewing history data must be stored securely |
-| [NFR-5.2](https://github.com/djtarulis/cs690devops/issues/5) | User data must never be shared with third parties without explicit user consent |
+| [NFR-5.1](https://github.com/djtarulis/cs690devops/issues/27) | User watchlist and viewing history data must be stored securely |
+| [NFR-5.2](https://github.com/djtarulis/cs690devops/issues/28) | User data must never be shared with third parties without explicit user consent |
 
 ---
 
@@ -160,7 +160,7 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Requirement |
 |----|-------------|
-| [NFR-6.1](https://github.com/djtarulis/cs690devops/issues/5) | Streaming platform integrations must be modular so that new services can be added without significant rework |
-| [NFR-6.2](https://github.com/djtarulis/cs690devops/issues/5) | The codebase must include documentation sufficient for a new developer to onboard within one day |
+| [NFR-6.1](https://github.com/djtarulis/cs690devops/issues/29) | Streaming platform integrations must be modular so that new services can be added without significant rework |
+| [NFR-6.2](https://github.com/djtarulis/cs690devops/issues/30) | The codebase must include documentation sufficient for a new developer to onboard within one day |
 
 ---
