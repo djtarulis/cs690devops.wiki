@@ -13,7 +13,7 @@
 <li><a href="#non-functional-requirements">Non-Functional Requirements</a></li>
 </ul>
 <hr>
-<h2>Overview</h2>
+<h1>Overview</h1>
 <h2>User Scenario</h2>
 <blockquote>
 <p><em>A Day in the Life of Lucas</em></p>
