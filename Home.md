@@ -58,9 +58,9 @@ The system must provide a centralized platform that allows users to track viewin
 | ID | Functional Requirement |
 |----|------------------------|
 | [FR-2.1](https://github.com/djtarulis/cs690devops/issues/5) | Users can add a title to their watchlist manually by typing a name |
-| [FR-2.2](https://github.com/djtarulis/cs690devops/issues/2) | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
-| [FR-2.3](https://github.com/djtarulis/cs690devops/issues/2) | Users can remove or archive titles from their watchlist |
-| [FR-2.4](https://github.com/djtarulis/cs690devops/issues/2) | Users can prioritize or reorder items in their watchlist |
+| [FR-2.2](https://github.com/djtarulis/cs690devops/issues/6) | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
+| [FR-2.3](https://github.com/djtarulis/cs690devops/issues/7) | Users can remove or archive titles from their watchlist |
+| [FR-2.4](https://github.com/djtarulis/cs690devops/issues/8) | Users can prioritize or reorder items in their watchlist |
 
 ---
 
@@ -70,8 +70,8 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| [FR-3.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can filter and sort their watchlist by genre, priority, or date added |
-| [FR-3.2](https://github.com/djtarulis/cs690devops/issues/2) | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
+| [FR-3.1](https://github.com/djtarulis/cs690devops/issues/9) | Users can filter and sort their watchlist by genre, priority, or date added |
+| [FR-3.2](https://github.com/djtarulis/cs690devops/issues/10) | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
 
 ---
 
