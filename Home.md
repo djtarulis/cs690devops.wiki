@@ -45,7 +45,7 @@ The system must provide a centralized platform that allows users to track viewin
 
 | ID | Functional Requirement |
 |----|------------------------|
-| FR-1.1 | Users can mark a title as **Watched**, **Watching**, or **Want to Watch** |
+| [FR-1.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can mark a title as **Watched**, **Watching**, or **Want to Watch** |
 | FR-1.2 | For series, users can log the specific season and episode they are currently on |
 | FR-1.3 | Users can view a complete history of all content they have finished |
 
