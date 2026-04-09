@@ -36,6 +36,17 @@ The system must provide a centralized platform that allows users to track viewin
 
 ---
 
+## Constraints
+ 
+These are hard constraints that are fixed and non-negotiable for the project. All design and implementation decisions must operate within these boundaries.
+ 
+| ID | Constraint | Description |
+|----|------------|-------------|
+| CON-1 | Console-based UI | The application interface must be entirely console/terminal-based. No graphical or web-based UI is permitted. |
+| CON-2 | .NET 10 | The application must be built using the latest version of .NET (currently .NET 10). No other frameworks or runtimes are permitted. |
+
+---
+
 ## Use Cases
 
 | Priority | Use Case | Reasoning |
@@ -84,7 +95,6 @@ The system must provide a centralized platform that allows users to track viewin
 | 🟡 Medium | [NFR-2.2](https://github.com/djtarulis/cs690devops/issues/22) | Watchlist loads within 3 seconds | Acceptable startup time for a console app |
 | 🟡 Medium | [NFR-3.2](https://github.com/djtarulis/cs690devops/issues/24) | Platform data refreshes regularly | Only relevant once platform integration is built |
 | 🟡 Medium | [NFR-6.2](https://github.com/djtarulis/cs690devops/issues/30) | Onboarding documentation | Important for maintainability; less urgent than user-facing features |
-| 🟢 Low | [NFR-1.2](https://github.com/djtarulis/cs690devops/issues/20) | Accessible on mobile and desktop | Console apps are inherently cross-platform via terminal; explicit mobile optimization is low priority |
 | 🟢 Low | [NFR-4.1](https://github.com/djtarulis/cs690devops/issues/25) | Unlimited watchlist size | Not a real constraint for a personal-use console app at MVP scale |
 | 🟢 Low | [NFR-4.2](https://github.com/djtarulis/cs690devops/issues/26) | Accommodate new platforms | Follows from NFR-6.1; only relevant in later iterations |
 | 🟢 Low | [NFR-5.1](https://github.com/djtarulis/cs690devops/issues/27) | Secure data storage | Local personal data on a personal machine is low risk at MVP scale |
@@ -94,7 +104,7 @@ The system must provide a centralized platform that allows users to track viewin
 
 ## Prototype
  
-The sketches below represent the core console UI flows for StreamTrack. Each screen shows what a user would see in their terminal at key moments in the application.
+The sketches below represent the core console UI. Each screen shows what a user would see in their terminal at key moments in the application.
 
 The prototype covers four screens:
  
@@ -102,3 +112,7 @@ The prototype covers four screens:
 - **Watchlist View** — a tabular list of saved titles with status, priority, and platform
 - **Add Title Flow** — the step-by-step console prompts for capturing a new title
 - **Title Detail View** — the full detail screen for a single title including episode tracking
+
+<img width="1062" height="737" alt="CS690Prototype" src="https://github.com/user-attachments/assets/703d3d9f-6159-42f4-9285-42479e704702" />
+ 
+---
