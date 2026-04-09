@@ -80,7 +80,6 @@ These are hard constraints that are fixed and non-negotiable for the project. Al
 | 🟢 Low | [FR-4.3](https://github.com/djtarulis/cs690devops/issues/13) | Suggest next title to watch | Dependent on having sufficient history and priorities set |
 | 🟢 Low | [FR-5.1](https://github.com/djtarulis/cs690devops/issues/14) | Display streaming platform per title | Requires external data integration |
 | 🟢 Low | [FR-5.2](https://github.com/djtarulis/cs690devops/issues/15) | Refresh platform availability | Infrastructure complexity; low MVP value |
-| 🟢 Low | [FR-5.3](https://github.com/djtarulis/cs690devops/issues/16) | Notify when a title becomes available | Significant additional complexity for a console app |
  
 ---
  
@@ -91,8 +90,7 @@ These are hard constraints that are fixed and non-negotiable for the project. Al
 | 🔴 High | [NFR-3.1](https://github.com/djtarulis/cs690devops/issues/23) | Data must persist reliably | Without persistence, the app is useless — users lose all their data on exit |
 | 🔴 High | [NFR-1.1](https://github.com/djtarulis/cs690devops/issues/19) | Add a title in under 10 seconds | A slow capture flow breaks the quick-capture use case entirely |
 | 🔴 High | [NFR-6.1](https://github.com/djtarulis/cs690devops/issues/29) | Modular platform integrations | Even if platform features are low priority now, building them tightly coupled creates technical debt |
-| 🟡 Medium | [NFR-2.1](https://github.com/djtarulis/cs690devops/issues/21) | Autocomplete within 2 seconds | Responsiveness matters in a console app but is less critical than persistence |
-| 🟡 Medium | [NFR-2.2](https://github.com/djtarulis/cs690devops/issues/22) | Watchlist loads within 3 seconds | Acceptable startup time for a console app |
+| 🟡 Medium | [NFR-2.1](https://github.com/djtarulis/cs690devops/issues/22) | Watchlist loads within 3 seconds | Acceptable startup time for a console app |
 | 🟡 Medium | [NFR-3.2](https://github.com/djtarulis/cs690devops/issues/24) | Platform data refreshes regularly | Only relevant once platform integration is built |
 | 🟡 Medium | [NFR-6.2](https://github.com/djtarulis/cs690devops/issues/30) | Onboarding documentation | Important for maintainability; less urgent than user-facing features |
 | 🟢 Low | [NFR-4.1](https://github.com/djtarulis/cs690devops/issues/25) | Unlimited watchlist size | Not a real constraint for a personal-use console app at MVP scale |
