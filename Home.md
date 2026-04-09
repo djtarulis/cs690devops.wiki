@@ -56,8 +56,7 @@ These are hard constraints that are fixed and non-negotiable for the project. Al
 | 🔴 High | UC-3 — Browse a Personal Watchlist | Browsing your own list is the direct payoff for saving content. UC-2 without UC-3 is a write-only black box. |
 | 🟡 Medium | UC-6 — Quick Capture | Reduces friction for UC-2, but in a console app the capture flow is already minimal. Important but not blocking. |
 | 🟡 Medium | UC-4 — Prioritize Content | Valuable for decision fatigue, but only meaningful once the user has enough saved content to feel overwhelmed. |
-| 🟢 Low | UC-5 — Know Where to Watch | Requires external API integration which adds significant complexity. Valuable but not essential for an MVP. |
- 
+
 ---
  
 ### Functional Requirements
