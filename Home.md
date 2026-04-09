@@ -36,131 +36,69 @@ The system must provide a centralized platform that allows users to track viewin
 
 ---
 
-## Use Cases & Functional Requirements
+## Use Cases
 
-### UC-1 — Track Viewing Progress
-
-**Description:** Lucas needs to log which episode and season he's currently on for any series he's watching, so he never loses his place.
-
-| ID | Functional Requirement |
-|----|------------------------|
-| [FR-1.1](https://github.com/djtarulis/cs690devops/issues/2) | Users can mark a title as **Watched**, **Watching**, or **Want to Watch** |
-| [FR-1.2](https://github.com/djtarulis/cs690devops/issues/3) | For series, users can log the specific season and episode they are currently on |
-| [FR-1.3](https://github.com/djtarulis/cs690devops/issues/4) | Users can view a complete history of all content they have finished |
-
+| Priority | Use Case | Reasoning |
+|----------|----------|-----------|
+| 🔴 High | UC-1 — Track Viewing Progress | This is the first pain point Lucas experiences every single day. Without it, the application has no core value. |
+| 🔴 High | UC-2 — Save Content for Later | The second most immediate pain — Lucas actively loses recommendations in real time. This is the other half of the core loop. |
+| 🔴 High | UC-3 — Browse a Personal Watchlist | Browsing your own list is the direct payoff for saving content. UC-2 without UC-3 is a write-only black box. |
+| 🟡 Medium | UC-6 — Quick Capture | Reduces friction for UC-2, but in a console app the capture flow is already minimal. Important but not blocking. |
+| 🟡 Medium | UC-4 — Prioritize Content | Valuable for decision fatigue, but only meaningful once the user has enough saved content to feel overwhelmed. |
+| 🟢 Low | UC-5 — Know Where to Watch | Requires external API integration which adds significant complexity. Valuable but not essential for an MVP. |
+ 
+---
+ 
+### Functional Requirements
+ 
+| Priority | ID | Requirement | Reasoning |
+|----------|----|-------------|-----------|
+| 🔴 High | [FR-1.1](https://github.com/djtarulis/cs690devops/issues/2) | Mark titles as Watched / Watching / Want to Watch | Core state tracking — everything else builds on this |
+| 🔴 High | [FR-1.2](https://github.com/djtarulis/cs690devops/issues/3) | Log season and episode for series | Directly solves Lucas's opening problem |
+| 🔴 High | [FR-2.1](https://github.com/djtarulis/cs690devops/issues/5) | Add a title manually | Entry point for the entire watchlist feature |
+| 🔴 High | [FR-3.1](https://github.com/djtarulis/cs690devops/issues/9) | Filter and sort watchlist | Makes the list usable once it grows beyond a handful of items |
+| 🔴 High | [FR-6.1](https://github.com/djtarulis/cs690devops/issues/17) | Add a title with only a name (minimal friction) | Encourages consistent use; a lengthy entry flow will be abandoned |
+| 🟡 Medium | [FR-1.3](https://github.com/djtarulis/cs690devops/issues/4) | View watch history | Useful reference, but secondary to tracking in-progress content |
+| 🟡 Medium | [FR-2.2](https://github.com/djtarulis/cs690devops/issues/6) | Attach a note or source to a title | Adds context but not required for the core loop |
+| 🟡 Medium | [FR-2.3](https://github.com/djtarulis/cs690devops/issues/7) | Remove or archive titles | Necessary for list hygiene but not day-one critical |
+| 🟡 Medium | [FR-2.4](https://github.com/djtarulis/cs690devops/issues/8) | Prioritize or reorder items | Pairs with UC-4; only valuable once the list has volume |
+| 🟡 Medium | [FR-4.1](https://github.com/djtarulis/cs690devops/issues/11) | Assign priority level to a title | Enables sorting by importance |
+| 🟡 Medium | [FR-4.2](https://github.com/djtarulis/cs690devops/issues/12) | Sort watchlist by priority | Requires FR-4.1 first |
+| 🟡 Medium | [FR-6.2](https://github.com/djtarulis/cs690devops/issues/18) | Search autocomplete for titles | Reduces misspellings, but complex to implement in a console UI |
+| 🟢 Low | [FR-3.2](https://github.com/djtarulis/cs690devops/issues/10) | Tag or categorize titles | Nice to have for organization; adds UI complexity |
+| 🟢 Low | [FR-4.3](https://github.com/djtarulis/cs690devops/issues/13) | Suggest next title to watch | Dependent on having sufficient history and priorities set |
+| 🟢 Low | [FR-5.1](https://github.com/djtarulis/cs690devops/issues/14) | Display streaming platform per title | Requires external data integration |
+| 🟢 Low | [FR-5.2](https://github.com/djtarulis/cs690devops/issues/15) | Refresh platform availability | Infrastructure complexity; low MVP value |
+| 🟢 Low | [FR-5.3](https://github.com/djtarulis/cs690devops/issues/16) | Notify when a title becomes available | Significant additional complexity for a console app |
+ 
+---
+ 
+### Non-Functional Requirements
+ 
+| Priority | ID | Requirement | Reasoning |
+|----------|----|-------------|-----------|
+| 🔴 High | [NFR-3.1](https://github.com/djtarulis/cs690devops/issues/23) | Data must persist reliably | Without persistence, the app is useless — users lose all their data on exit |
+| 🔴 High | [NFR-1.1](https://github.com/djtarulis/cs690devops/issues/19) | Add a title in under 10 seconds | A slow capture flow breaks the quick-capture use case entirely |
+| 🔴 High | [NFR-6.1](https://github.com/djtarulis/cs690devops/issues/29) | Modular platform integrations | Even if platform features are low priority now, building them tightly coupled creates technical debt |
+| 🟡 Medium | [NFR-2.1](https://github.com/djtarulis/cs690devops/issues/21) | Autocomplete within 2 seconds | Responsiveness matters in a console app but is less critical than persistence |
+| 🟡 Medium | [NFR-2.2](https://github.com/djtarulis/cs690devops/issues/22) | Watchlist loads within 3 seconds | Acceptable startup time for a console app |
+| 🟡 Medium | [NFR-3.2](https://github.com/djtarulis/cs690devops/issues/24) | Platform data refreshes regularly | Only relevant once platform integration is built |
+| 🟡 Medium | [NFR-6.2](https://github.com/djtarulis/cs690devops/issues/30) | Onboarding documentation | Important for maintainability; less urgent than user-facing features |
+| 🟢 Low | [NFR-1.2](https://github.com/djtarulis/cs690devops/issues/20) | Accessible on mobile and desktop | Console apps are inherently cross-platform via terminal; explicit mobile optimization is low priority |
+| 🟢 Low | [NFR-4.1](https://github.com/djtarulis/cs690devops/issues/25) | Unlimited watchlist size | Not a real constraint for a personal-use console app at MVP scale |
+| 🟢 Low | [NFR-4.2](https://github.com/djtarulis/cs690devops/issues/26) | Accommodate new platforms | Follows from NFR-6.1; only relevant in later iterations |
+| 🟢 Low | [NFR-5.1](https://github.com/djtarulis/cs690devops/issues/27) | Secure data storage | Local personal data on a personal machine is low risk at MVP scale |
+| 🟢 Low | [NFR-5.2](https://github.com/djtarulis/cs690devops/issues/28) | No third-party data sharing | No external integrations exist yet at MVP stage |
+ 
 ---
 
-### UC-2 — Save Content for Later (Watchlist)
+## Prototype
+ 
+The sketches below represent the core console UI flows for StreamTrack. Each screen shows what a user would see in their terminal at key moments in the application.
 
-**Description:** When Lucas hears about a movie or show from a coworker, social media, or any other source, he needs a quick way to capture it before he forgets.
-
-| ID | Functional Requirement |
-|----|------------------------|
-| [FR-2.1](https://github.com/djtarulis/cs690devops/issues/5) | Users can add a title to their watchlist manually by typing a name |
-| [FR-2.2](https://github.com/djtarulis/cs690devops/issues/6) | Users can attach a note or source when saving a title (e.g., *"Recommended by coworker"*) |
-| [FR-2.3](https://github.com/djtarulis/cs690devops/issues/7) | Users can remove or archive titles from their watchlist |
-| [FR-2.4](https://github.com/djtarulis/cs690devops/issues/8) | Users can prioritize or reorder items in their watchlist |
-
----
-
-### UC-3 — Browse a Personal Watchlist
-
-**Description:** Instead of scrolling endlessly through streaming platforms, Lucas should be able to consult his own curated list of content he actually wants to watch.
-
-| ID | Functional Requirement |
-|----|------------------------|
-| [FR-3.1](https://github.com/djtarulis/cs690devops/issues/9) | Users can filter and sort their watchlist by genre, priority, or date added |
-| [FR-3.2](https://github.com/djtarulis/cs690devops/issues/10) | Users can tag or categorize titles (e.g., *Movies*, *Comedy*, *Watch with Partner*) |
-
----
-
-### UC-4 — Prioritize Content
-
-**Description:** When overwhelmed by options, Lucas needs a way to rank or organize what he wants to watch next so decision fatigue doesn't paralyze him.
-
-| ID | Functional Requirement |
-|----|------------------------|
-| [FR-4.1](https://github.com/djtarulis/cs690devops/issues/11) | Users can assign a priority level (e.g., High / Medium / Low) to any watchlist item |
-| [FR-4.2](https://github.com/djtarulis/cs690devops/issues/12) | Users can sort their watchlist by priority to surface the most important titles first |
-| [FR-4.3](https://github.com/djtarulis/cs690devops/issues/13) | The system can suggest what to watch next based on the user's highest-priority unwatched titles |
-
----
-
-### UC-5 — Know Where to Watch
-
-**Description:** Lucas needs to know which streaming platform carries each title so he isn't hunting across services.
-
-| ID | Functional Requirement |
-|----|------------------------|
-| [FR-5.1](https://github.com/djtarulis/cs690devops/issues/14) | Each title displays which streaming platform(s) it is currently available on |
-| [FR-5.2](https://github.com/djtarulis/cs690devops/issues/15) | Platform availability information is refreshed regularly to reflect current catalog changes |
-| [FR-5.3](https://github.com/djtarulis/cs690devops/issues/16) | Users are notified if a saved title becomes available on a platform they have access to |
-
----
-
-### UC-6 — Quick Capture
-
-**Description:** Lucas needs to be able to save a title instantly, in the moment, with minimal friction — whether he's on his phone between meetings or browsing social media late at night.
-
-| ID | Functional Requirement |
-|----|------------------------|
-| [FR-6.1](https://github.com/djtarulis/cs690devops/issues/17) | Users can add a title with only a name and nothing else required |
-| [FR-6.2](https://github.com/djtarulis/cs690devops/issues/18) | The system provides search autocomplete to resolve partial or misspelled title entries |
-
----
-
-## Non-Functional Requirements
-
-### Usability
-
-| ID | Requirement |
-|----|-------------|
-| [NFR-1.1](https://github.com/djtarulis/cs690devops/issues/19) | A user must be able to add a title to their watchlist in under 10 seconds with no prior training |
-| [NFR-1.2](https://github.com/djtarulis/cs690devops/issues/20) | The system must be fully accessible on both mobile and desktop devices |
-
----
-
-### Performance
-
-| ID | Requirement |
-|----|-------------|
-| [NFR-2.1](https://github.com/djtarulis/cs690devops/issues/21) | Search and autocomplete results must return within 2 seconds |
-| [NFR-2.2](https://github.com/djtarulis/cs690devops/issues/22) | Watchlist and progress data must load within 3 seconds on a standard mobile connection |
-
----
-
-### Reliability
-
-| ID | Requirement |
-|----|-------------|
-| [NFR-3.1](https://github.com/djtarulis/cs690devops/issues/23) | The system must persist all user data reliably — no viewing progress or watchlist entries should ever be silently lost |
-| [NFR-3.2](https://github.com/djtarulis/cs690devops/issues/24) | Platform availability data must be refreshed on a regular schedule to prevent stale results |
-
----
-
-### Scalability
-
-| ID | Requirement |
-|----|-------------|
-| [NFR-4.1](https://github.com/djtarulis/cs690devops/issues/25) | The system must support watchlists of unlimited size without degrading performance |
-| [NFR-4.2](https://github.com/djtarulis/cs690devops/issues/26) | The system must accommodate a growing number of supported streaming platforms without architectural rework |
-
----
-
-### Privacy & Security
-
-| ID | Requirement |
-|----|-------------|
-| [NFR-5.1](https://github.com/djtarulis/cs690devops/issues/27) | User watchlist and viewing history data must be stored securely |
-| [NFR-5.2](https://github.com/djtarulis/cs690devops/issues/28) | User data must never be shared with third parties without explicit user consent |
-
----
-
-### Maintainability
-
-| ID | Requirement |
-|----|-------------|
-| [NFR-6.1](https://github.com/djtarulis/cs690devops/issues/29) | Streaming platform integrations must be modular so that new services can be added without significant rework |
-| [NFR-6.2](https://github.com/djtarulis/cs690devops/issues/30) | The codebase must include documentation sufficient for a new developer to onboard within one day |
-
----
+The prototype covers four screens:
+ 
+- **Main Menu** — the application entry point with numbered navigation options
+- **Watchlist View** — a tabular list of saved titles with status, priority, and platform
+- **Add Title Flow** — the step-by-step console prompts for capturing a new title
+- **Title Detail View** — the full detail screen for a single title including episode tracking
